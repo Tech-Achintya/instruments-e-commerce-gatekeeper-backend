@@ -1,0 +1,20 @@
+{
+  "name": "gatekeeper-music-store-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "No-database music store backend used to exercise the GateKeeper API gateway.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

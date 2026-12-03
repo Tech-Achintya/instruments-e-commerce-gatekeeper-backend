@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: octave-room-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GATEWAY_ORIGIN
+        value: https://gatekeeper-gateway.duckdns.org
+      - key: ALLOW_VERCEL_PREVIEWS
+        value: "true"
+      # Set this in the Render dashboard to your Vercel production URL
+      # (comma-separated). *.vercel.app previews are allowed separately.
+      - key: CORS_ORIGINS
+        sync: false
